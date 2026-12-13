@@ -1,6 +1,12 @@
-# GateLink by OnlyFin
+#GateLink
+Your Gate. Your Link.
 
-GateLink turns a compatible ESP32 CYD into a touchscreen remote for HellzGate. Use it to start and stop recordings, check the master and its nodes, and review your last run directly on the display.
+An independent ESP32 touchscreen controller for HellzGate, developed by OnlyFin.
+
+GateLink brings the HellzGate dashboard to a compact 2.8-inch Cheap Yellow Display (CYD). Monitor Wi-Fi and BLE collection, start and stop recordings, check node and system health, and manage your connection without having to keep the HellzGate web interface open.
+
+A retro-inspired interface, customizable themes, animated backgrounds and an interactive companion make GateLink more than just a remote display.
+GateLink is a controller, not a standalone wardriving scanner. HellzGate performs the survey and stores the recording data; GateLink connects to the master over Wi-Fi.
 
 ## Download
 
@@ -10,12 +16,34 @@ This package contains the Windows flasher and firmware build 7b78452 for the **4
 
 ## Features
 
-- **Live dashboard** with recording time, Wi-Fi AP and BLE counts, online nodes, GPS status, and the master’s SD status.
-- **Run controls** with saved names and presets, a pre-run check, and stop confirmation.
-- **Last Run** with final counts and the master’s save status when confirmed. The summary is stored in the CYD’s built-in flash and stays available offline.
-- **Quick Settings** for the master fan, survey mode, animations, and brightness from 5% to 100%. Tap the title or down chevron to open it.
-- **Connection Manager** with saved Wi-Fi profiles, manual network discovery, startup connection, and automatic reconnect.
-- **Hellion companion** with XP, outfit unlocks, evolutions, and customizable pixel-art backgrounds.
+Recording and monitoring
+- Live Wi-Fi access point and BLE statistics, online node status and recording duration.
+- Start and stop recordings from the touchscreen.
+- Custom run names, an on-screen keyboard and reusable name presets.
+- Pre-run checks and recording confirmation from the HellzGate master.
+- Detailed run statistics, including 2.4 GHz and 5 GHz counts, unique devices and total records.
+- Last-run summary with final Wi-Fi and BLE counts, duration and SD save status.
+- Individual wired node monitoring and master-managed node firmware update controls.
+- GPS fix, satellite count, accuracy, SD card status, available storage and write errors.
+- Wi-Fi-only or mixed survey mode and cooling fan controls, where supported by the master.
+Connection management
+- Automatic connection at startup and configurable automatic reconnection.
+- Manual Wi-Fi connection with editable SSID, password and master IPv4 address.
+- On-demand discovery of nearby 2.4 GHz networks.
+- Saved connection profiles, connection testing and a manual disconnect option.
+- Separate Wi-Fi and HellzGate API status indicators.
+- Quick access to connection information by tapping the link badge on the dashboard.
+Personalization
+- Seven built-in color palettes and custom RGB565 accent colors.
+- Seven backgrounds: HellzGate Fortress, Synthwave, Starfield, Digital Rain, Inferno, Forest and Plain.
+- Interactive, renameable companion with expressions, dialogue, outfits, evolution forms, XP and achievements.
+- Animated GateLink startup screen with quick boot and tap-to-skip options.
+- Adjustable display brightness, character and background animation settings, and touchscreen calibration.
+- Persistent preferences and quick settings.
+Performance and diagnostics
+- Five graphics modes: Automatic, High, Balanced, Efficiency and Safe.
+- Lightweight graphics rendering designed for the ESP32's constrained memory.
+- Diagnostics for free and minimum heap, largest free block, scene rendering, API latency, signal strength, connection drop codes and controller uptime.
 
 ## Screenshots
 
