@@ -1,4 +1,5 @@
-#GateLink
+# GateLink
+
 Your Gate. Your Link.
 
 An independent ESP32 touchscreen controller for HellzGate, developed by OnlyFin.
@@ -26,6 +27,7 @@ Recording and monitoring
 - Individual wired node monitoring and master-managed node firmware update controls.
 - GPS fix, satellite count, accuracy, SD card status, available storage and write errors.
 - Wi-Fi-only or mixed survey mode and cooling fan controls, where supported by the master.
+
 Connection management
 - Automatic connection at startup and configurable automatic reconnection.
 - Manual Wi-Fi connection with editable SSID, password and master IPv4 address.
@@ -33,6 +35,7 @@ Connection management
 - Saved connection profiles, connection testing and a manual disconnect option.
 - Separate Wi-Fi and HellzGate API status indicators.
 - Quick access to connection information by tapping the link badge on the dashboard.
+
 Personalization
 - Seven built-in color palettes and custom RGB565 accent colors.
 - Seven backgrounds: HellzGate Fortress, Synthwave, Starfield, Digital Rain, Inferno, Forest and Plain.
@@ -40,6 +43,7 @@ Personalization
 - Animated GateLink startup screen with quick boot and tap-to-skip options.
 - Adjustable display brightness, character and background animation settings, and touchscreen calibration.
 - Persistent preferences and quick settings.
+
 Performance and diagnostics
 - Five graphics modes: Automatic, High, Balanced, Efficiency and Safe.
 - Lightweight graphics rendering designed for the ESP32's constrained memory.
