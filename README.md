@@ -4,7 +4,7 @@ Your Gate. Your Link.
 
 An independent ESP32 touchscreen controller for HellzGate, developed by OnlyFin.
 
-GateLink brings the HellzGate dashboard to a compact 2.8-inch Cheap Yellow Display (CYD). Monitor Wi-Fi and BLE collection, start and stop recordings, check node and system health, and manage your connection without having to keep the HellzGate web interface open.
+GateLink brings the HellzGate dashboard to a compact 2.8-inch Cheap Yellow Display (CYD). Monitor Wi-Fi and BLE collection, start and stop recordings, check node and system health.
 
 A retro-inspired interface, customizable themes, animated backgrounds and an interactive companion make GateLink more than just a remote display.
 GateLink is a controller, not a standalone wardriving scanner. HellzGate performs the survey and stores the recording data; GateLink connects to the master over Wi-Fi.
