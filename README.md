@@ -13,7 +13,7 @@ GateLink is a controller, not a standalone wardriving scanner. HellzGate perform
 
 **[Download GateLink-ST7789-v1.zip](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v1/GateLink-ST7789-v1.zip)**
 
-This package contains the Windows flasher and firmware build 7b78452 for the **4 MB ESP32-2432S028R CYD with an ST7789 display**. Extract the ZIP and run GateLinkFlasher.exe on 64-bit Windows. It verifies a backup before asking you to confirm the flash. [Read the full flashing instructions](https://github.com/OnlyFin/GateLink-Releases/releases/tag/GateLink-ST7789-v1).
+This package contains the Windows flasher and firmware build for the **4 MB ESP32-2432S028R CYD with an ST7789 display**. Extract the ZIP and run GateLinkFlasher.exe on 64-bit Windows. It verifies a backup before asking you to confirm the flash. [Read the full flashing instructions](https://github.com/OnlyFin/GateLink-Releases/releases/tag/GateLink-ST7789-v1).
 
 ## Features
 
@@ -51,7 +51,7 @@ Performance and diagnostics
 
 ## Screenshots
 
-Firmware UI previews rendered from build 7b78452 with sample run data.
+Firmware UI previews rendered with sample run data.
 
 | Home dashboard | Quick Settings |
 | --- | --- |
