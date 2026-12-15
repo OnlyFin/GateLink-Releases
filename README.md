@@ -1,4 +1,4 @@
-# GateLink
+# GateLink V2
 
 Your Gate. Your Link.
 
@@ -11,7 +11,7 @@ GateLink is a controller, not a standalone wardriving scanner. HellzGate perform
 
 ## Download
 
-**[Download GateLink ST7789 v2 for Windows](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v2/Gatelink.ST7789.v2.zip)**
+**[Download GateLink ST7789 V2 for Windows](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v2/Gatelink.ST7789.v2.zip)**
 
 This package contains the Windows flasher and firmware for the **4 MB ESP32-2432S028R CYD with an ST7789 display**. Extract the ZIP and run `GateLinkFlasher.exe` on 64-bit Windows. Choose **1** to back up and flash GateLink. The flasher verifies the backup before asking you to confirm the flash.
 
@@ -78,7 +78,11 @@ Choose **2** to enter a WDGWars API key through a masked USB prompt and sync the
 
 ## Screenshots
 
-Firmware UI previews rendered with sample run data.
+Firmware UI previews rendered with sample data.
+
+| Live Signal View | CYD Storage | WDGWars setup and CSV transfers |
+| --- | --- | --- |
+| ![GateLink Live Signal View showing sample Wi-Fi and BLE detections](gatelink-signal-view.png) | ![GateLink CYD Storage showing sample MicroSD capacity and free space](gatelink-cyd-storage.png) | ![GateLink CSV Transfers screen showing WDGWars status and USB Key Setup](gatelink-wdgwars.png) |
 
 | Home dashboard | Quick Settings |
 | --- | --- |
