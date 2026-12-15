@@ -11,13 +11,34 @@ GateLink is a controller, not a standalone wardriving scanner. HellzGate perform
 
 ## Download
 
-**[Download GateLink-ST7789-v1.zip](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v1/GateLink-ST7789-v1.zip)**
+**[Download GateLink ST7789 v2 for Windows](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v2/Gatelink.ST7789.v2.zip)**
 
-This package contains the Windows flasher and firmware build for the **4 MB ESP32-2432S028R CYD with an ST7789 display**. Extract the ZIP and run GateLinkFlasher.exe on 64-bit Windows. It verifies a backup before asking you to confirm the flash. [Read the full flashing instructions](https://github.com/OnlyFin/GateLink-Releases/releases/tag/GateLink-ST7789-v1).
+This package contains the Windows flasher and firmware for the **4 MB ESP32-2432S028R CYD with an ST7789 display**. Extract the ZIP and run `GateLinkFlasher.exe` on 64-bit Windows. Choose **1** to back up and flash GateLink. The flasher verifies the backup before asking you to confirm the flash.
+
+Choose **2** to enter a WDGWars API key through a masked USB prompt and sync the CYD clock, or **3** to sync the clock and keep the saved key. [Read the v2 release notes](https://github.com/OnlyFin/GateLink-Releases/releases/tag/GateLink-ST7789-v2).
 
 ## Features
 
-Recording and monitoring
+### CSV transfers and MicroSD storage
+
+- Browse saved HellzGate runs and download CSVs over Wi-Fi to the CYD's MicroSD card.
+- See which runs have already been downloaded, follow transfer progress, and discard incomplete downloads automatically.
+- Browse and delete local CSVs with confirmation. See pending and uploaded files at a glance.
+- View HellzGate and CYD storage separately, including CYD MicroSD capacity, used space, and free space.
+
+### WDGWars uploads
+
+- Verify a WDGWars API key and upload supported CSVs directly from the CYD over HTTPS.
+- Follow upload progress and view saved upload receipts to identify previously uploaded files.
+- See WDGWars verification status on the dashboard. Uploads require an internet-connected Wi-Fi profile, a verified key, a valid device clock, and a supported WiGLE-format CSV smaller than 40 MB.
+
+### Live Signal View and node analytics
+
+- Watch Wi-Fi and BLE detections from all nodes or filter by node. Signal rings show received signal strength.
+- View per-node run detections and radio capabilities, including 2.4 GHz and 5 GHz Wi-Fi and BLE where reported.
+
+### Recording and monitoring
+
 - Live Wi-Fi access point and BLE statistics, online node status and recording duration.
 - Start and stop recordings from the touchscreen.
 - Custom run names, an on-screen keyboard and reusable name presets.
@@ -28,23 +49,29 @@ Recording and monitoring
 - GPS fix, satellite count, accuracy, SD card status, available storage and write errors.
 - Wi-Fi-only or mixed survey mode and cooling fan controls, where supported by the master.
 
-Connection management
+### Connection management
+
 - Automatic connection at startup and configurable automatic reconnection.
-- Manual Wi-Fi connection with editable SSID, password and master IPv4 address.
+- Save Wi-Fi profiles separately from connecting. A HellzGate master IP is optional for internet-only networks.
+- Switch networks for the current session while retaining your startup profile.
 - On-demand discovery of nearby 2.4 GHz networks.
 - Saved connection profiles, connection testing and a manual disconnect option.
 - Separate Wi-Fi and HellzGate API status indicators.
 - Quick access to connection information by tapping the link badge on the dashboard.
 
-Personalization
-- Seven built-in color palettes and custom RGB565 accent colors.
-- Seven backgrounds: HellzGate Fortress, Synthwave, Starfield, Digital Rain, Inferno, Forest and Plain.
-- Interactive, renameable companion with expressions, dialogue, outfits, evolution forms, XP and achievements.
+### Personalization
+
+- 11 preset color palettes, including Copper, Aurora, Deep Sea, and Orchid, plus custom RGB565 accent colors.
+- 10 backgrounds, including Moonlit Dunes, Harbor Lights, and Aurora Ridge.
+- Interactive, renameable companion with expanded dialogue, offline reactions, outfits, evolution forms, XP and achievements.
 - Animated GateLink startup screen with quick boot and tap-to-skip options.
 - Adjustable display brightness, character and background animation settings, and touchscreen calibration.
 - Persistent preferences and quick settings.
 
-Performance and diagnostics
+### Performance and diagnostics
+
+- Support for HellzGate v0.9.8 Beta session and record APIs.
+- Streaming file transfers, transfer diagnostics, and ESP32 reset reason reporting.
 - Five graphics modes: Automatic, High, Balanced, Efficiency and Safe.
 - Lightweight graphics rendering designed for the ESP32's constrained memory.
 - Diagnostics for free and minimum heap, largest free block, scene rendering, API latency, signal strength, connection drop codes and controller uptime.
