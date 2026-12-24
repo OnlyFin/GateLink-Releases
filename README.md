@@ -1,4 +1,4 @@
-# GateLink V2
+# GateLink v2.5
 
 Your Gate. Your Link.
 
@@ -9,21 +9,21 @@ GateLink brings the HellzGate dashboard to a compact 2.8-inch Cheap Yellow Displ
 A retro-inspired interface, customizable themes, animated backgrounds and an interactive companion make GateLink more than just a remote display.
 GateLink is a controller, not a standalone wardriving scanner. HellzGate performs the survey and stores the recording data; GateLink connects to the master over Wi-Fi.
 
-## v2.5 Update
-
-- **Field Check** shows recording readiness, GPS fix, online nodes, and storage for both HellzGate and the CYD.
-- **Link Health** shows Wi-Fi signal, HellzGate API status and latency, and the last Wi-Fi disconnect code.
-- **CSV Transfers** is now available directly from the main menu.
-
-[Download GateLink ST7789 v2.5 for Windows](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v2.5/GateLink-ST7789-v2.5.zip) · [Release notes](https://github.com/OnlyFin/GateLink-Releases/releases/tag/GateLink-ST7789-v2.5)
-
 ## Download
 
-**[Download GateLink ST7789 V2 for Windows](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v2/Gatelink.ST7789.v2.zip)**
+**[Download GateLink ST7789 v2.5 for Windows](https://github.com/OnlyFin/GateLink-Releases/releases/download/GateLink-ST7789-v2.5/GateLink-ST7789-v2.5.zip)**
 
 This package contains the Windows flasher and firmware for the **4 MB ESP32-2432S028R CYD with an ST7789 display**. Extract the ZIP and run `GateLinkFlasher.exe` on 64-bit Windows. Choose **1** to back up and flash GateLink. The flasher verifies the backup before asking you to confirm the flash.
 
-Choose **2** to enter a WDGWars API key through a masked USB prompt and sync the CYD clock, or **3** to sync the clock and keep the saved key. [Read the v2 release notes](https://github.com/OnlyFin/GateLink-Releases/releases/tag/GateLink-ST7789-v2).
+Choose **2** to enter a WDGWars API key through a masked USB prompt and sync the CYD clock, or **3** to sync the clock and keep the saved key. [Read the v2.5 release notes](https://github.com/OnlyFin/GateLink-Releases/releases/tag/GateLink-ST7789-v2.5).
+
+## v2.5 Update
+
+- **New dashboards.** Choose Companion, Compact, or Field Monitor from Quick Settings or Appearance. Compact shows separate 2.4 GHz, 5 GHz, and BLE counts, plus average AP/min and the last Wi-Fi network name.
+- **Hellion companion update.** Earn XP across 50 levels and unlock eight evolution forms and an expanded wardrobe.
+- **Field Check** shows recording readiness, GPS fix, online nodes, and storage for both HellzGate and the CYD.
+- **Link Health** shows Wi-Fi signal, HellzGate API status and latency, and the last Wi-Fi disconnect code.
+- **CSV Transfers** is now available directly from the main menu.
 
 ## Features
 
